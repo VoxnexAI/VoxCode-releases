@@ -4,6 +4,8 @@
 
 A Windows app for using Claude Code in many projects at once. Put up to nine chats side by side, each in its own project. A chat's window turns green when it finishes, and amber when it needs your answer.
 
+Each window also has a terminal and the project's files, to look through and edit. Two chats can work on two branches of the same project at the same time, each with files of its own.
+
 ## [Download VoxCode for Windows](https://github.com/VoxnexAI/VoxCode-releases/releases/latest/download/VoxCode-Setup.exe)
 
 1. Open the file you downloaded. If your browser holds it back, keep it: in Edge, click the three dots beside it, then **Keep**, **Show more**, **Keep anyway**. Windows may then say "Windows protected your PC", because the installer isn't signed. Click **More info**, then **Run anyway**.
